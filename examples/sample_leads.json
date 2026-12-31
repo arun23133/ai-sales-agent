@@ -1,0 +1,24 @@
+[
+  {
+    "company": "PayNest (demo)",
+    "company_size": 240,
+    "country": "India",
+    "email": "priya@paynest.example",
+    "email_clicks": 2,
+    "email_opens": 4,
+    "industry": "fintech",
+    "name": "Priya Sharma",
+    "page_views": 9,
+    "replies": 1,
+    "title": "VP of Sales"
+  },
+  {
+    "company": "OldMill (demo)",
+    "company_size": 9000,
+    "country": "Germany",
+    "email": "tom@oldmill.example",
+    "industry": "manufacturing",
+    "name": "Tom Becker",
+    "title": "Office Assistant"
+  }
+]
